@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.logoImg {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+.logoText {
+  margin: 0;
+  font-size: 20px;
+}
+.layout {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  max-width: 1320px;
+}
+.sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  min-width: 0;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  padding: 8px;
+}
+.article {
+  flex: 1;
+  min-width: 0;
+  max-width: 760px;
+  padding: 8px;
+}
+.article p,
+.article li,
+.article h1,
+.article h2,
+.article h3 {
+  overflow-wrap: anywhere;
+}
+.article a {
+  overflow-wrap: anywhere;
+}
+.article pre {
+  background: #f4f4f4;
+  padding: 8px;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.article code {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.article img {
+  max-width: 100%;
+  height: auto;
+}
+.menuButton {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px;
+  align-items: center;
+}
+.docsTreeButton {
+  margin-right: auto;
+}
+.topicTreeButton {
+  margin-left: auto;
+}
+.sidebar.show {
+  display: block;
+  position: fixed;
+  top: 60px;
+  right: 16px;
+  width: min(300px, 85vw);
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
+  background: white;
+  padding: 16px;
+  box-shadow: 0 4px 12px #0003;
+  z-index: 1001;
+}
+.docsTree.show {
+  left: 16px;
+  right: auto;
+}
+.topicTree.show {
+  right: 16px;
+  left: auto;
+}
