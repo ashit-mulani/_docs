@@ -59,7 +59,7 @@ const server = http.createServer(async (req, res) => {
     const topicTree = buildTopicTree({
       markdown: markdownResult.data,
     });
-    const html = htmlPage({
+    const html = await htmlPage({
       article: htmlResult.data,
       docsTree: docsTreeResult?.data,
       topicTree,

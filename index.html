@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Docs | Fluoce</title>
+    <link rel="stylesheet" href="/assets/index.css" />
+    <link rel="icon" href="/assets/favicon.ico" />
+    <script src="/assets/index.js"></script>
+  </head>
+  <body>
+    <div class="layout">
+      <nav class="top-bar"></nav>
+      <div class="menu-bar">
+        <button class="menu-btn">Docs Menu</button>
+        <button class="topic-btn">On This Page</button>
+      </div>
+      <main class="article-layout">
+        <aside class="sidebar docs-tree">{{ docsTreeHtml }}</aside>
+        <article class="article">{{article}}</article>
+        <aside class="sidebar topic-tree">{{ topicTreeHtml }}</aside>
+      </main>
+      <footer class="footer"></footer>
+    </div>
+  </body>
+</html>

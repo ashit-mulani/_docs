@@ -67,7 +67,7 @@ export const buildPages = () =>
           throw new Error(htmlResult.error.message);
         }
         const topicTree = buildTopicTree({ markdown });
-        const page = htmlPage({
+        const page = await htmlPage({
           article: htmlResult.data,
           docsTree: docsTreeResult.data,
           topicTree,

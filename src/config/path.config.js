@@ -9,6 +9,11 @@ export const rootDir = path.resolve(currentDir, "..");
 
 export const distDir = path.resolve(cwd, "dist");
 
+export const indexHtmlFile =
+  path.basename(rootDir) === "src"
+    ? path.resolve(rootDir, "../index.html")
+    : path.join(rootDir, "index.html");
+
 export const docsDir =
   path.basename(rootDir) === "src"
     ? path.resolve(rootDir, "../_docs")
